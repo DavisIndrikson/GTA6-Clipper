@@ -1,4 +1,4 @@
-![GTA 6 clipper screenshot Proof](Screenshot Proof.png)
+![GTA 6 clipper screenshot Proof](Screenshot%20Proof.png)
 # GTA 6 Clipper
 
 Turns long GTA 6 streams (IShowSpeed, Kai Cenat and other big streamers) into funny vertical clips with word-by-word
